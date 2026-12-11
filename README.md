@@ -1,9 +1,8 @@
 # Examen · La Rustine
 
-[Votre prénom et votre nom]
+[Agathe Lepoutre]
 
-**Mon site en ligne** : [l'adresse de votre site GitHub Pages]
-
+**Mon site en ligne** : [https://alepoutre07.github.io/examen-vibe-coding/]
 ---
 
 Examen du cours **Vibe coding et collaboration** (UX UI 2e année · L'École de design Nantes Atlantique · Media Design lab).
